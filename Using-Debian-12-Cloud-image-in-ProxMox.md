@@ -5,7 +5,6 @@ This document provides the commands used to create and configure a Proxmox VM wi
 
 ---
 
-## **Commands Used**
 
 ### **Step 1: Navigate to Storage Directory**
 ```bash
